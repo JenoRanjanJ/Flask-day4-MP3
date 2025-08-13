@@ -1,0 +1,12 @@
+.flash-success {
+  border-left: 6px solid #198754;
+}
+.flash-error {
+  border-left: 6px solid #dc3545;
+}
+.card .form-control.is-invalid {
+  box-shadow: none;
+}
+.card .form-control:focus {
+  box-shadow: none;
+}
